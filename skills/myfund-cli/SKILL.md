@@ -16,6 +16,8 @@ metadata:
 
 # myFund CLI
 
+> **Deprecated:** myfund-cli is no longer maintained. Prefer the official myFund MCP server at `https://myfund.pl/mcp/` when it is available.
+
 - Use `myfund` CLI for myFund portfolio queries instead of calling the myFund API directly.
 - Run `myfund capabilities` first when unsure which command to run.
 - Prefer focused commands (`summary`, `performance`, `positions`, `position`, `allocation`, `history`) over `raw-response`.

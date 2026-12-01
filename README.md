@@ -1,5 +1,10 @@
 # myFund CLI
 
+> [!WARNING]
+> **This project is deprecated and no longer maintained.**
+> myFund released an official MCP server: `https://myfund.pl/mcp/` ([announcement](https://myfund.pl/index.php?raport=forum&forum=2&topic=7307)).
+> Connect to it from any MCP client that supports remote servers with OAuth.
+
 Agent-friendly JSON CLI for querying myFund portfolio data without pushing the full beta API payload into your context window.
 
 `myfund` calls the myfund.pl API, normalizes the parts agents usually need, and writes compact JSON that is easy to parse from scripts, skills, and automation.
